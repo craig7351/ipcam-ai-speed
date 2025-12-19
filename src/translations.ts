@@ -34,6 +34,11 @@ export const TRANSLATIONS = {
     inferenceBackend: 'INFERENCE BACKEND',
     backendCpu: 'CPU (Stable)',
     backendGpu: 'GPU (Fast)',
+    speedCalibration: 'SPEED CALIBRATION',
+    displayRefresh: 'UI REFRESH RATE',
+    anomalyThreshold: 'ANOMALY JUMP THRESHOLD',
+    faster: 'Faster',
+    slower: 'Slower',
     // States
     IDLE: 'IDLE',
     SCANNING: 'SCANNING',
@@ -60,8 +65,9 @@ export const TRANSLATIONS = {
     congestionLow: 'LOW',
     recHigh: 'RECOMMEND DISPATCHING TRAFFIC CONTROL UNITS.',
     recNormal: 'TRAFFIC CONDITIONS ARE OPTIMAL.',
-    reportText: (seconds: number, cars: number, buses: number, people: number) => 
-        `BASED ON REAL-TIME ANALYSIS OF ${seconds} SECONDS OF FOOTAGE. DETECTED ${cars} CARS, ${buses} BUSES, AND ${people} PEDESTRIANS.`
+    trafficSummary: 'TRAFFIC SUMMARY',
+    reportText: (seconds: number, cars: number, buses: number, people: number) =>
+      `BASED ON REAL-TIME ANALYSIS OF ${seconds} SECONDS OF FOOTAGE. DETECTED ${cars} CARS, ${buses} BUSES, AND ${people} PEDESTRIANS.`
   },
   ZH: {
     title: '智慧交通監控系統 V2.0',
@@ -96,6 +102,11 @@ export const TRANSLATIONS = {
     inferenceBackend: '運算後端',
     backendCpu: 'CPU (穩定)',
     backendGpu: 'GPU (極速)',
+    speedCalibration: '速度校準 (米/像素%)',
+    displayRefresh: '數值刷新頻率 (ms)',
+    anomalyThreshold: '異常跳變排除門檻',
+    faster: '較快',
+    slower: '較慢',
     // States
     IDLE: '待機中',
     SCANNING: '掃描中',
@@ -122,8 +133,9 @@ export const TRANSLATIONS = {
     congestionLow: '低',
     recHigh: '建議派遣交通指揮單位。',
     recNormal: '目前交通狀況理想。',
-    reportText: (seconds: number, cars: number, buses: number, people: number) => 
-        `基於 ${seconds} 秒的即時影像分析。共偵測到 ${cars} 輛汽車，${buses} 輛公車，以及 ${people} 位行人。`
+    trafficSummary: '交通綜述',
+    reportText: (seconds: number, cars: number, buses: number, people: number) =>
+      `基於 ${seconds} 秒的即時影像分析。共偵測到 ${cars} 輛汽車，${buses} 輛公車，以及 ${people} 位行人。`
   },
   JP: {
     title: '交通監視システム V2.0',
@@ -158,6 +170,11 @@ export const TRANSLATIONS = {
     inferenceBackend: '推論バックエンド',
     backendCpu: 'CPU (安定)',
     backendGpu: 'GPU (高速)',
+    speedCalibration: '速度キャリブレーション',
+    displayRefresh: '更新レート (ms)',
+    anomalyThreshold: '異常なジャンプ閾値',
+    faster: 'より速く',
+    slower: 'より遅く',
     // States
     IDLE: 'スタンバイ',
     SCANNING: 'スキャン中',
@@ -184,7 +201,8 @@ export const TRANSLATIONS = {
     congestionLow: '低',
     recHigh: '交通整理員の派遣を推奨します。',
     recNormal: '現在の交通状況は最適です。',
-    reportText: (seconds: number, cars: number, buses: number, people: number) => 
-        `${seconds}秒間のリアルタイム分析結果。自動車${cars}台、バス${buses}台、歩行者${people}人を検知しました。`
+    trafficSummary: '交通概況',
+    reportText: (seconds: number, cars: number, buses: number, people: number) =>
+      `${seconds}秒間のリアルタイム分析結果。自動車${cars}台、バス${buses}台、歩行者${people}人を検知しました。`
   }
 };
