@@ -1,7 +1,7 @@
-# 👁️ 智慧交通監控系統 V2.0 (民權大橋版)
+# 👁️ 智慧交通監控系統 V2.0 (Matrix Traffic Surveillance)
 
 > **"The Matrix is everywhere. It is all around us."**  
-> 一個結合 **駭客任務 (The Matrix)** 視覺風格與 **TensorFlow.js** 真實 AI 邊緣運算的交通監控儀表板。
+> 一個結合 **駭客任務 (The Matrix)** 視覺風格與 **TensorFlow.js** 真實前端 AI 邊緣運算的交通監控儀表板。
 
 [English](README.en.md) | [中文](README.md)
 
@@ -12,21 +12,19 @@
 [![Status](https://img.shields.io/badge/Status-Operational-00ff41?style=for-the-badge)](https://github.com/craig7351/ipcam-ai-speed)
 [![AI Engine](https://img.shields.io/badge/AI_Engine-TensorFlow.js-orange?style=for-the-badge)](https://www.tensorflow.org/js)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
 </div>
 
 ## 📖 目錄
 
 - [🌉 專案簡介](#-專案簡介)
-- [📹 功能展示影片](#-功能展示影片)
+- [📹 功能展示](#-功能展示)
 - [✨ 核心特色](#-核心特色)
-- [📸 畫面截圖](#-畫面截圖)
+- [📸 系統截圖](#-系統截圖)
 - [🛠️ 技術架構](#-技術架構)
 - [🚀 快速開始](#-快速開始)
-- [🎮 操作指南](#-操作指南)
 - [⚠️ 故障排除](#-故障排除)
 - [📜 授權](#-授權)
 
@@ -34,15 +32,21 @@
 
 ## 🌉 專案簡介
 
-本專案將 **台北市民權大橋** 的公開即時影像 (CCTV) 轉化為一個高科技監控中心。不同於傳統的播放器，本系統搭載了前端 AI 引擎，能即時掃描並辨識畫面中的車輛與行人，並在您的瀏覽器中直接生成專業的交通分析報告。
+本專案將 **台北市交通即時影像 (CCTV)** 轉化為一個高科技監控中心。系統搭載了前端 AI 引擎，能即時掃描並辨識畫面中的車輛與行人，並在您的瀏覽器中直接生成專業的交通分析報告。
+
+目前支援路口：
+*   **046 民權大橋**
+*   **BOT047 忠孝基隆路口**
+
+不同於傳統的播放器，本系統完全在**客戶端 (Client-side)** 運行 AI 推論，確保影像數據無需上傳至雲端，保障隱私同時展現 Edge AI 的強大效能。
 
 ---
 
-## 📹 功能展示影片
+## 📹 功能展示
 
 <div align="center">
 
-[![Matrix Traffic Surveillance V2.0 Demo](https://img.youtube.com/vi/awURxOSHVQU/maxresdefault.jpg)](https://www.youtube.com/watch?v=awURxOSHVQU)
+[![Matrix Traffic Surveillance V2.0 Demo](screenshots/hero.png)](https://www.youtube.com/watch?v=4EDn0fIY5AY)
 
 **點擊上方圖片觀看完整功能展示影片**
 
@@ -63,37 +67,31 @@
     *   **智慧追蹤**：實作平滑物件追蹤演算法與 CSS 補間動畫，消除偵測框抖動。
 *   **⚡ 極致效能控制**：
     *   **雙引擎切換**：支援 **CPU (穩定模式)** 與 **GPU (WebGL 加速模式)** 切換。
-    *   **即時調校**：可隨時調整偵測頻率 (FPS) 與信心門檻 (Confidence Threshold)。
-    *   **效能監控**：即時顯示 FPS 與掉幀 (Dropped Frames) 數據。
-*   **🌍 多國語言支援**：
-    *   完整支援 **英文 (English)**、**繁體中文** 與 **日文 (日本語)** 介面切換。
+    *   **真實效能監控**：即時顯示 FPS 與掉幀 (Dropped Frames) 數據。
+*   **🌍 完整多國語言**：
+    *   內建 **英文 (English)**、**繁體中文** 與 **日文 (日本語)** 介面切換。
 *   **📊 智慧交通分析**：
-    *   **自動掃描**：3 分鐘自動掃描流程。
+    *   **自動掃描**：3 分鐘自動倒數掃描流程。
     *   **報告生成**：自動產出車流密度、車種分佈與擁塞指數圖表。
 
 ---
 
-## 📸 畫面截圖
+## 📸 系統截圖
 
-### 1. 系統待機與設定
-*駭客任務風格儀表板等待指令中。支援即時語言切換與效能調校。*
+### 1. 監控儀表板 (待機模式)
+*即時影像串流、Matrix 雨特效與控制面板。*
 
-![待機畫面](screenshots/standby.png)
+![待機畫面](screenshots/hero.png)
 
-### 2. AI 掃描模式
-*即時物件偵測，搭配平滑的綠色偵測框疊加層。*
+### 2. AI 掃描與偵測
+*即時辨識車輛與行人，並標記追蹤框。*
 
 ![掃描模式](screenshots/scanning.png)
 
-### 3. 交通分析報告
-*包含圖表與 AI 生成建議的綜合報告。*
+### 3. 分析報告
+*掃描完成後自動生成詳細交通數據報告。*
 
 ![分析報告](screenshots/report.png)
-
-### 4. 多國語言支援 (中/日)
-*為國際使用者提供的完整在地化介面。*
-
-![多國語言展示](screenshots/i18n.png)
 
 ---
 
@@ -101,18 +99,14 @@
 
 | 類別 | 技術 | 說明 |
 |----------|------------|-------------|
-| **前端框架** | React 19 + Vite | 快速、現代化的 UI 開發體驗 |
-| **樣式設計** | Tailwind CSS v4 | 客製化 Matrix 主題配置 |
-| **AI 核心** | TensorFlow.js | 基於瀏覽器的機器學習框架 |
-| **模型** | COCO-SSD | 物件偵測模型 (lite_mobilenet_v2) |
-| **視訊串流** | hls.js | HLS 串流播放支援 |
+| **前端框架** | React 19 + Vite | 使用最新的 React 核心與打包工具 |
+| **樣式設計** | Tailwind CSS v4 | 下一代原子化 CSS 引擎 |
+| **AI 核心** | TensorFlow.js | Google 開發的 Web 機器學習框架 |
+| **模型** | COCO-SSD | MobileNet V2 輕量化物件偵測模型 |
+| **串流技術** | hls.js | 處理 HLS (.m3u8) 串流影像 |
 | **圖表** | Recharts | 數據視覺化 |
-| **圖示** | Lucide React | 向量圖示庫 |
 
----
-## 🧠 系統架構 (System Architecture)
-
-本專案採用 **純前端推論 (Client-side Inference)** 架構，確保數據隱私與低延遲。
+### 🧠 系統架構圖 (System Architecture)
 
 ```mermaid
 graph LR
@@ -147,23 +141,17 @@ graph LR
 
 ---
 
-## 🎮 操作指南
-
-1.  **系統初始化**：神經網路模型會自動載入，進度條顯示載入進度。
-2.  **設定配置**：在掃描前點擊左下角的 **齒輪圖示** 可調整效能設定 (GPU/CPU)。
-3.  **開始掃描**：點擊 **[啟動 AI 掃描]** 開始 3 分鐘的分析流程。
-4.  **查看報告**：掃描完成 (或透過開發者指令跳過) 後，將呈現詳細報告。
-
----
-
 ## ⚠️ 故障排除
 
 ### CORS 錯誤 / 黑畫面
 *   本專案使用 **Vite Proxy** 來繞過政府影像來源的 CORS 限制。
-*   **必要條件**：您必須透過 `http://localhost:5173` 訪問網站。使用 `127.0.0.1` 或部署到靜態主機 (如 GitHub Pages) 若無後端 Proxy 將導致影片無法播放。
+*   **必要條件**：您必須透過 `http://localhost:5173` 訪問網站。使用 `127.0.0.1`或直接開啟 HTML 檔案將無法播放影片。
 
 ### GPU 異常
-*   若切換至 **GPU** 模式時畫面變黑或凍結，表示您的顯示卡驅動程式與 WebGL 不相容。請重新整理頁面以恢復 **CPU** 模式。
+*   若切換至 **GPU** 模式時畫面變黑或凍結，表示您的顯示卡驅動程式與 WebGL 不相容。請重新整理頁面以恢復預設的 **CPU** 模式。
+
+### 初始載入緩慢
+*   首次載入 COCO-SSD 模型約需下載 2-5MB 數據，請耐心等待神經網路初始化完成。
 
 ---
 
