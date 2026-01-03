@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[![Status](https://img.shields.io/badge/Status-Operational-00ff41?style=for-the-badge)](https://github.com/yourusername/tn-cctv-viewer)
+[![Status](https://img.shields.io/badge/Status-Operational-00ff41?style=for-the-badge)](https://github.com/craig7351/ipcam-ai-speed)
 [![AI Engine](https://img.shields.io/badge/AI_Engine-TensorFlow.js-orange?style=for-the-badge)](https://www.tensorflow.org/js)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
@@ -111,32 +111,40 @@ This project transforms the public CCTV feed of **Minquan Bridge, Taipei City** 
 
 ---
 
+## 🧠 System Architecture
+
+This project utilizes a **Client-side Inference** architecture, ensuring maximum privacy and zero latency.
+
+```mermaid
+graph LR
+    A[CCTV Stream .m3u8] -->|Vite Proxy| B(Browser / hls.js)
+    B --> C{AI Engine}
+    C -->|WASM/WebGL| D[COCO-SSD Model]
+    D --> E[Object Tracking]
+    E --> F[Dashboard / Charts]
+```
+
+---
+
 ## 🚀 Quick Start
 
 ### Prerequisites
 *   Node.js (v18+)
 *   npm
 
-### Installation
+### Installation (One-click for Windows)
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/your-username/tn-cctv-viewer.git
-    cd tn-cctv-viewer
+    git clone https://github.com/craig7351/ipcam-ai-speed.git
+    cd ipcam-ai-speed
     ```
 
-2.  **Install dependencies**
-    ```bash
-    npm install
-    ```
+2.  **Start the System**
+    Simply double-click `start.bat` in the root directory. It will automatically install dependencies and start the server.
 
-3.  **Start the development server**
-    ```bash
-    npm run dev
-    ```
-
-4.  **Access the dashboard**
-    Open your browser and navigate to `http://localhost:5173`.
+3.  **Access the Dashboard**
+    Navigate to `http://localhost:5173` in your browser.
 
 ---
 

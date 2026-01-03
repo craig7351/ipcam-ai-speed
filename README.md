@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[![Status](https://img.shields.io/badge/Status-Operational-00ff41?style=for-the-badge)](https://github.com/yourusername/tn-cctv-viewer)
+[![Status](https://img.shields.io/badge/Status-Operational-00ff41?style=for-the-badge)](https://github.com/craig7351/ipcam-ai-speed)
 [![AI Engine](https://img.shields.io/badge/AI_Engine-TensorFlow.js-orange?style=for-the-badge)](https://www.tensorflow.org/js)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
@@ -110,6 +110,20 @@
 | **圖示** | Lucide React | 向量圖示庫 |
 
 ---
+## 🧠 系統架構 (System Architecture)
+
+本專案採用 **純前端推論 (Client-side Inference)** 架構，確保數據隱私與低延遲。
+
+```mermaid
+graph LR
+    A[CCTV Stream .m3u8] -->|Vite Proxy| B(Browser / hls.js)
+    B --> C{AI Engine}
+    C -->|WASM/WebGL| D[COCO-SSD Model]
+    D --> E[Object Tracking]
+    E --> F[Dashboard / Charts]
+```
+
+---
 
 ## 🚀 快速開始
 
@@ -117,25 +131,18 @@
 *   Node.js (v18+)
 *   npm
 
-### 安裝步驟
+### 安裝步驟 (Windows 一鍵啟動)
 
 1.  **複製專案**
     ```bash
-    git clone https://github.com/your-username/tn-cctv-viewer.git
-    cd tn-cctv-viewer
+    git clone https://github.com/craig7351/ipcam-ai-speed.git
+    cd ipcam-ai-speed
     ```
 
-2.  **安裝依賴套件**
-    ```bash
-    npm install
-    ```
+2.  **啟動系統**
+    直接雙擊執行目錄下的 `start.bat`，系統將自動安裝套件並啟動服務。
 
-3.  **啟動開發伺服器**
-    ```bash
-    npm run dev
-    ```
-
-4.  **進入儀表板**
+3.  **進入儀表板**
     開啟瀏覽器並前往 `http://localhost:5173`。
 
 ---
